@@ -1,6 +1,6 @@
 {
   "name": "@hylostudio/obscura",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Crawler policies and content protection for websites",
   "keywords": [
     "robots-txt",
@@ -14,13 +14,13 @@
     "cloudflare-workers",
     "content-protection"
   ],
-  "homepage": "https://github.com/vanlyh/Obscura#readme",
+  "homepage": "https://github.com/hylostudio/Obscura#readme",
   "bugs": {
-    "url": "https://github.com/vanlyh/Obscura/issues"
+    "url": "https://github.com/hylostudio/Obscura/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vanlyh/Obscura.git"
+    "url": "git+https://github.com/hylostudio/Obscura.git"
   },
   "license": "MIT",
   "type": "module",

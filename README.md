@@ -158,7 +158,7 @@ For real bot protection, use a WAF with behavioral detection and rate limiting (
 ## Development
 
 ```sh
-git clone https://github.com/vanlyh/Obscura.git
+git clone https://github.com/hylostudio/Obscura.git
 cd Obscura
 npm test
 npm run check
