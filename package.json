@@ -1,0 +1,58 @@
+{
+  "name": "@hylostudio/obscura",
+  "version": "0.1.1",
+  "description": "Crawler policies and content protection for websites",
+  "keywords": [
+    "robots-txt",
+    "ai-crawlers",
+    "anti-scraping",
+    "crawler",
+    "user-agent",
+    "middleware",
+    "express",
+    "nextjs",
+    "cloudflare-workers",
+    "content-protection"
+  ],
+  "homepage": "https://github.com/vanlyh/Obscura#readme",
+  "bugs": {
+    "url": "https://github.com/vanlyh/Obscura/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vanlyh/Obscura.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./browser": {
+      "types": "./src/browser.d.ts",
+      "import": "./src/browser.js"
+    }
+  },
+  "bin": {
+    "obscura": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/browser.js && node --check src/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

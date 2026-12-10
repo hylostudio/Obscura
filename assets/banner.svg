@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#262933" stroke-width="1"/></pattern></defs>
+  <rect width="1200" height="320" rx="20" fill="#101116"/>
+  <rect x="790" width="410" height="320" fill="url(#grid)"/>
+  <path d="M1000 40L1120 110V210L1000 280L880 210V110Z" fill="#171a24" stroke="#353b50" stroke-width="2"/>
+  <path d="M1000 78L1080 124V196L1000 242L920 196V124Z" fill="none" stroke="#a9b8ef" stroke-width="16"/>
+  <path d="M944 192L1056 128" stroke="#a9b8ef" stroke-width="16"/>
+  <text x="64" y="64" fill="#a9b8ef" font-family="monospace" font-size="16" letter-spacing="3">HYLOSTUDIO / OPEN SOURCE</text>
+  <text x="58" y="180" fill="#f4f4f6" font-family="Arial, sans-serif" font-size="100" font-weight="700" letter-spacing="-5">Obscura</text>
+  <text x="65" y="231" fill="#a7aab7" font-family="Arial, sans-serif" font-size="23">Crawler policies. Content protection.</text>
+  <text x="65" y="280" fill="#777e92" font-family="monospace" font-size="14">JAVASCRIPT / TYPESCRIPT / MIT</text>
+</svg>

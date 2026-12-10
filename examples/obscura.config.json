@@ -1,0 +1,1 @@
+{"server":{"brand":"My Website","policy":{"training":true,"search":false,"personal":true,"downloaders":true},"excludedPaths":["/api/auth/callback"]},"browser":{"canonical":"https://example.com","allowedHosts":["preview.example.com"],"redirectCopies":false,"message":"My Website pages can't be saved","background":"#1f2a4d","color":"#ffffff"}}
